@@ -1,0 +1,27 @@
+h1 {
+    color: #f30101;
+    font-size: 2em;
+    margin-bottom: 40px;
+}
+div {
+    background-image:url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNAN3ewCbd164itZ22m2ndoKU_Nyl0ZdhxU4D08su_aA&s=10);
+    padding: 10px;
+    border-radius: 1px;
+}
+li {
+    color: #c00e44;
+    font-size: 11.2em;
+    margin-bottom: 40px;
+}
+html {
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0ROqhYcWPBcByNQEcrc6FjIhlwC2ZuxKS_ZgwA8zafA&s=10);
+    color: #940020;
+    font-family: Arial, sans-serif;
+}
+p
+    {
+        color: rgb(13, 23, 119);
+        font-size: 40px;
+        font-style: oblique;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
