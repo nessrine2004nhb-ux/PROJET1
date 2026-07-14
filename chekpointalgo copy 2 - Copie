@@ -1,0 +1,29 @@
+start
+
+variables = {
+    letters: "abcdefghijklmnopqrstuvwxyz",
+    vowels: "aeiou",
+    Characters: "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+    numbers: "0123456789",
+}
+input =  { "mar7ba 3alem 123";
+length  = 14;
+vowels = 4;
+consonants = 7;
+numbers = 3;
+words = 3
+}
+process = {
+    read :"mar7ba 3alem 123";
+    read :"mar7ba ";
+    read :"3alem ";
+    read :"123"
+}
+decision = {
+    if:same sentese read 
+    else : dont read
+}
+output
+"mar7ba 3alem 123" 
+
+end 
